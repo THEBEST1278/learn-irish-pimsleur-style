@@ -10,6 +10,7 @@
   const upper = s => String(s).toUpperCase();
   // How each word is said. A new word in the course needs a line here (tools/check_course.js names the missing ones).
   const SAID = {
+    "stór": "stohr", "dúirt": "doorch",
     "a": "uh", "abhaile": "uh-WAL-yuh", "abhainn": "OW-in", "ach": "ahkh", "acu": "AH-kuh", "admháil": "AD-wawl", "aer": "ayr", "ag": "egʸ",
     "agaibh": "AH-giv", "againn": "AH-gin", "agam": "AH-gum", "agat": "AH-gut", "aghaidh": "IGH-ee", "agus": "AH-gus", "aice": "AK-uh", "aici": "EK-ee",
     "aifreann": "AF-run", "aige": "EG-uh", "ailliliú": "al-i-LOO", "ailléirge": "al-AYR-guh", "aimsir": "AM-shir", "ainm": "AN-im", "aintín": "AN-cheen",

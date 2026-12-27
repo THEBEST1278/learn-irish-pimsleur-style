@@ -1,6 +1,6 @@
 # Phrases to record: female voice
 
-For a woman: these are the forms a woman says. 0 of 818 recorded so far.
+For a woman: these are the forms a woman says. 0 of 851 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -1008,3 +1008,41 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `cb451efe9a` | Tiocfaidh mé. | CHUK-ee may. | example for -adh, -aidh: I will come. |  |
 | `946df480b0` | gorm | GUR-um | name of rg, rm, lb (letter) |  |
 | `404ff10ded` | Dearg. | JAR-ug. | example for rg, rm, lb: Red. |  |
+
+## Short texts
+
+| File name | Irish | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `8b165b15eb` | oscailte | US-kul-chuh | Signs in town: Open |  |
+| `33df45bfa6` | dúnta inniu | DOON-tuh in-YUV | Signs in town: Closed today |  |
+| `65b5cc041e` | bealach amach | BAL-ukh uh-MAHKH | Signs in town: Exit |  |
+| `2e1a958a5a` | leithreas | LEH-riss | Signs in town: Toilet |  |
+| `3108205f35` | cógaslann | KOH-guss-lun | Signs in town: Pharmacy |  |
+| `fdd28b7be5` | Dia duit! Aoife is ainm dom. | JEE-uh dut! EE-fuh iss AN-im dum. | Aoife introduces herself: Hello! My name is Aoife. |  |
+| `f7bc6610d0` | tá mé i mo chónaí i nGaillimh. | taw may ih muh KHOH-nee ih NGAL-iv. | Aoife introduces herself: I live in Galway. |  |
+| `6e29461eef` | tá mé tríocha bliain d'aois, agus is múinteoir mé. | taw may TREE-uh-khuh BLEE-in deesh, AH-gus iss MOON-chohr may. | Aoife introduces herself: I'm thirty, and I'm a teacher. |  |
+| `15189ff0f7` | tá mé pósta, agus tá beirt pháistí agam. | taw may POHSS-tuh, AH-gus taw bertch FAWSH-tee AH-gum. | Aoife introduces herself: I'm married and I have two children. |  |
+| `65cb9701b7` | is maith liom ceol. | iss mah lum kyohl. | Aoife introduces herself: I like music. |  |
+| `3243021870` | téigh go dtí an margadh, le do thoil. | chay guh jee un MAR-uh-guh, leh duh hull. | A shopping list: Please go to the market. |  |
+| `2dd2ed2f8a` | tá arán, bainne agus uibheacha uainn. | taw uh-RAWN, BAN-yuh AH-gus uibheacha uainn. | A shopping list: We need bread, milk and eggs. |  |
+| `c1fb8cc868` | agus cileagram trátaí. | AH-gus KIL-uh-grahm TRAW-tee. | A shopping list: And a kilo of tomatoes. |  |
+| `06eaf937c2` | ná ceannaigh iasc: tá sé ródhaor. | naw ceannaigh EE-usk: taw shay ROH-ghayr. | A shopping list: Don't buy fish: it's too expensive. |  |
+| `4afcedde31` | go raibh maith agat! feicfidh mé tú um thráthnóna. | guh rev mah AH-gut! FEK-ee may too um hraw-NOH-nuh. | A shopping list: Thank you! See you this evening. |  |
+| `38df3614f4` | haigh! tá mé i gCorcaigh anois. | high! taw may ih GUR-kee uh-NISH. | A message from Cork: Hi! I'm in Cork now. |  |
+| `3bb79a47b0` | seo é mo chéad uair anseo, agus tá sé go hálainn. | shuh ay muh hyayd OO-ur un-SHUH, AH-gus taw shay guh HAW-lin. | A message from Cork: This is my first time here, and it's very beautiful. |  |
+| `a1ff7adfeb` | chuaigh mé go dtí an músaem inné. | KHOO-ig may guh jee un moo-SAYM in-YAY. | A message from Cork: Yesterday I went to the museum. |  |
+| `1620fa73a8` | tá an bia an-bhlasta, agus tá sé saor. | taw un BEE-uh AHN-WLAHS-tuh, AH-gus taw shay sayr. | A message from Cork: The food is very good, and it's cheap. |  |
+| `28659e4186` | beidh sé ag cur báistí amárach, mar sin tá mé ag fanacht san óstán. | bay shay egʸ kur BAWSH-chee uh-MAW-rukh, mar shin taw may egʸ FAHN-ukht sun OHS-tawn. | A message from Cork: Tomorrow it will rain, so I'm staying at the hotel. |  |
+| `cc4b110824` | airím uaim thú! | AR-eem WEM hoo! | A message from Cork: I miss you! |  |
+| `3f44dd1a6f` | Dia duit, a stór! conas atá tú inniu? | JEE-uh dut, uh stohr! KUN-us uh-TAW too in-YUV? | A message from Grandma: Hello, my dear! How are you today? |  |
+| `b2573b84a3` | deir Mam go bhfuil fiabhras ort. | deir mahm guh will FEE-uv-russ urt. | A message from Grandma: Your mum says you have a fever. |  |
+| `6ccf514559` | ól tae agus codail go leor. | ohl tay AH-gus codail guh lyohr. | A message from Grandma: Drink tea and sleep a lot. |  |
+| `bf7d4a2e14` | ná téigh ag obair amárach. | naw chay egʸ UB-ir uh-MAW-rukh. | A message from Grandma: Don't go to work tomorrow. |  |
+| `67d6dbbc2e` | tá mé ag guí ar do shon. | taw may egʸ gwee erʸ duh hun. | A message from Grandma: I'm praying for you. |  |
+| `da8aa3f033` | go dtaga biseach ort go luath! go mbeannaí Dia duit! | guh DAH-guh BISH-ukh urt guh LOO-uh! guh MAN-ee JEE-uh dut! | A message from Grandma: Get well soon. God bless you! |  |
+| `824eb51faa` | lá amháin chuaigh Niamh go dtí an margadh. | law uh-WAWN KHOO-ig NEE-uv guh jee un MAR-uh-guh. | The lost wallet: One day Niamh went to the market. |  |
+| `85fda2c377` | go tobann dúirt sí: "cá bhfuil mo sparán?" | guh TUB-un doorch shee: "kaw will muh SPAR-awn?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `46ae6cc1bc` | bhí imní uirthi. | vee IM-nee ER-hee. | The lost wallet: She was very worried. |  |
+| `fa097655ea` | dúirt fear: "an é seo do sparán?" | doorch far: "un ay shuh duh SPAR-awn?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `3aaac403a2` | "is é! go raibh maith agat!" a dúirt Niamh. | "iss ay! guh rev mah AH-gut!" uh doorch NEE-uv. | The lost wallet: “Yes! Thank you!” said Niamh. |  |
+| `4293f367bc` | sa deireadh bhí áthas uirthi. "buíochas le Dia!" | suh JER-uh vee AW-hus ER-hee. "BWEE-khuss leh JEE-uh!" | The lost wallet: In the end she was happy. “Thank God!” |  |

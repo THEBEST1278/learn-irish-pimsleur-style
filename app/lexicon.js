@@ -785,3 +785,19 @@ return {
   "óstán": L("a hotel", ["hotel"]),
 };
 })();
+
+// Words of the short texts (texts.js).
+Object.assign(window.LEXICON, {
+  "cógaslann": { en: "a pharmacy", match: ["pharmacy"] },
+  "trom": { en: "heavy (go trom: heavily)", match: [] },
+  "an-ocras": { en: "great hunger (an-: very)", match: [] },
+  "uibheacha": { en: "eggs", match: ["eggs"] },
+  "uainn": { en: "from us (tá … uainn: we need)", match: [] },
+  "ceannaigh": { en: "buy!", match: ["buy"] },
+  "bia": { en: "food", match: ["food"] },
+  "stór": { en: "treasure (a stór: my dear)", match: [] },
+  "deir": { en: "says", match: ["says"] },
+  "codail": { en: "sleep!", match: ["sleep"] },
+  "dúirt": { en: "said", match: ["said"] },
+  "fear": { en: "a man", match: ["a man"] },
+});

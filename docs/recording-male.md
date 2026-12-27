@@ -1,6 +1,6 @@
 # Phrases to record: male voice
 
-For a man: these are the forms a man says. 0 of 818 recorded so far.
+For a man: these are the forms a man says. 0 of 834 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -1008,3 +1008,24 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `cb451efe9a` | Tiocfaidh mé. | CHUK-ee may. | example for -adh, -aidh: I will come. |  |
 | `946df480b0` | gorm | GUR-um | name of rg, rm, lb (letter) |  |
 | `404ff10ded` | Dearg. | JAR-ug. | example for rg, rm, lb: Red. |  |
+
+## Short texts
+
+| File name | Irish | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `8b165b15eb` | oscailte | US-kul-chuh | Signs in town: Open |  |
+| `33df45bfa6` | dúnta inniu | DOON-tuh in-YUV | Signs in town: Closed today |  |
+| `65b5cc041e` | bealach amach | BAL-ukh uh-MAHKH | Signs in town: Exit |  |
+| `2e1a958a5a` | leithreas | LEH-riss | Signs in town: Toilet |  |
+| `3108205f35` | cógaslann | KOH-guss-lun | Signs in town: Pharmacy |  |
+| `65a2096e4c` | haigh! tá brón orm, tá mé déanach. | high! taw brohn UR-um, taw may JAY-nukh. | A friend who's late: Hi! Sorry, I'm late. |  |
+| `575a74b1bd` | tá sé ag cur báistí go trom. | taw shay egʸ kur BAWSH-chee guh trom. | A friend who's late: It's raining a lot. |  |
+| `6216d0f4f5` | tá mé ar an mbus. | taw may erʸ un muss. | A friend who's late: I'm on the bus. |  |
+| `2540fb702d` | beidh mé sa chaife i gceann deich nóiméad. | bay may suh KHAF-ay ih gyown jehy NOH-mayd. | A friend who's late: I'll be at the café in ten minutes. |  |
+| `6710465e3b` | tá an-ocras orm! feicfidh mé tú! | taw an-ocras UR-um! FEK-ee may too! | A friend who's late: I'm very hungry! See you soon! |  |
+| `824eb51faa` | lá amháin chuaigh Niamh go dtí an margadh. | law uh-WAWN KHOO-ig NEE-uv guh jee un MAR-uh-guh. | The lost wallet: One day Niamh went to the market. |  |
+| `85fda2c377` | go tobann dúirt sí: "cá bhfuil mo sparán?" | guh TUB-un doorch shee: "kaw will muh SPAR-awn?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `46ae6cc1bc` | bhí imní uirthi. | vee IM-nee ER-hee. | The lost wallet: She was very worried. |  |
+| `fa097655ea` | dúirt fear: "an é seo do sparán?" | doorch far: "un ay shuh duh SPAR-awn?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `3aaac403a2` | "is é! go raibh maith agat!" a dúirt Niamh. | "iss ay! guh rev mah AH-gut!" uh doorch NEE-uv. | The lost wallet: “Yes! Thank you!” said Niamh. |  |
+| `4293f367bc` | sa deireadh bhí áthas uirthi. "buíochas le Dia!" | suh JER-uh vee AW-hus ER-hee. "BWEE-khuss leh JEE-uh!" | The lost wallet: In the end she was happy. “Thank God!” |  |
