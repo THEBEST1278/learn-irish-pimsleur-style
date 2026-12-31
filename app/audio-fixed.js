@@ -1,2 +1,2 @@
 // Recordings made again under the same name (tools/bump.sh adds them): id -> the version that has the new one.
-window.AUDIO_FIXED = {};
+window.AUDIO_FIXED = {"1342cda6f1":6,"1600845bb9":6,"1c3bcaa427":6,"1f08172b7e":6,"27b146e5f4":6,"27c2a0421a":6,"29687e6822":6,"3122f27392":6,"3b57f06992":6,"4ad1eaf243":6,"63ca14d94d":6,"6c68dcf238":6,"86a28d88f0":6,"909157dd48":6,"b3c6b35668":6,"d204fb97cd":6,"d567c82b7d":6,"e470835a63":6,"e61dc16471":6,"f2ea47e8df":6,"1521a64de8":6,"186c8bab0b":6,"1ee4d7d845":6,"1ff1eb7c11":6,"238ed8cbfe":6,"392f6dfec8":6,"5dad77cf3a":6,"6546d85f0b":6,"6c0596b8ac":6,"8b4b36a634":6,"a875976da4":6,"aa700d8aff":6,"cce37f5e7b":6,"ced39310bd":6,"ddaed5c31e":6};

@@ -44,7 +44,7 @@
       {
         key: "h", title: "Sounds 3 · A letter and an h",
         items: [
-          S("bh", "cons", "bh, mh", "bhí", "v, w", "An h after a letter softens it. Bh and mh are v next to e and i, and w next to a, o and u", ex("Oíche mhaith!", "Good night!"), ["mh", "bh"]),
+          S("bh", "cons", "bh, mh", "bhí", "v, w", "An h after a letter softens it. Bh and mh are v next to e and i, and w next to a, o and u. Many speakers say v there too, and so do the two voices here, most of the time", ex("Oíche mhaith!", "Good night!"), ["mh", "bh"]),
           S("ch", "cons", "ch", "loch", "kh", "The ch of Scottish loch. Next to e and i it is lighter, like a strong h in huge", ex("Fiche.", "Twenty.")),
           S("dh", "cons", "dh, gh", "dhá", "gh, y", "Next to e and i this is y. Next to a, o and u it is a g that doesn't quite close, far back in the throat", ex("Dhá chéad.", "Two hundred."), ["Dh", "dh", "gh"]),
           S("th", "cons", "th, sh", "thú", "h", "Th and sh are just h", ex("Go raibh maith agat!", "Thank you!"), ["th"]),

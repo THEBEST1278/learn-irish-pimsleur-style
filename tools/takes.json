@@ -1,0 +1,34 @@
+{
+ "male": {
+  "Fuar.": "+0%",
+  "Ghaeltacht": "-30%",
+  "Niamh": "+0%",
+  "againn fós.": "-30%",
+  "anois?": "-20%",
+  "ba": "-20%",
+  "deirfiúr": "-20%",
+  "fuar": "+0%",
+  "féachaint": "-30%",
+  "gcabhair!": "-30%",
+  "gceann": "+0%",
+  "tsóinseáil": "-20%",
+  "um thráthnóna?": "-30%",
+  "uncail": "+0%",
+  "Ó Murchú": "+0%"
+ },
+ "female": {
+  "Anuraidh.": "-20%",
+  "Inniu.": "-30%",
+  "aici": "-30%",
+  "anuraidh": "-20%",
+  "anuraidh.": "-30%",
+  "armtha": "-20%",
+  "bhaint": "-20%",
+  "bheirt": "-20%",
+  "ceathrú": "-30%",
+  "dtús": "-30%",
+  "mise": "+0%",
+  "tú anseo?": "-30%",
+  "tú inné?": "+0%"
+ }
+}

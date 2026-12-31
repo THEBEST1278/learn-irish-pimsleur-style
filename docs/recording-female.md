@@ -24,8 +24,8 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `d799121534` | Tá mé go maith. | taw may guh mah. | I'm fine |  |
 | `327d34d4ac` | táim go maith | tawm guh mah | example in the note for: I'm fine |  |
 | `9e88dfb7cc` | Go maith, go raibh maith agat. | guh mah, guh rev mah AH-gut. | fine, thank you |  |
-| `538fe69d38` | Agus tú féin? | AH-gus too hayn? | and you? |  |
-| `fc2ce20843` | Féin | hayn | example in the note for: and you? |  |
+| `538fe69d38` | Agus tú féin? | AH-gus too fayn? | and you? |  |
+| `fc2ce20843` | Féin | fayn | example in the note for: and you? |  |
 | `5957280955` | Go raibh maith agat! | guh rev mah AH-gut! | thank you |  |
 | `36094fe75d` | go raibh maith agaibh | guh rev mah AH-giv | example in the note for: thank you |  |
 | `f011a610be` | Tá fáilte romhat! | taw FAWL-chuh ROH-ut! | you're welcome |  |
@@ -34,7 +34,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `1da87ade6e` | Oíche mhaith! | EE-hyuh wah! | good night |  |
 | `01cb330421` | Dia is Muire duit! Aoife is ainm dom. Cad is ainm duit? | JEE-uh iss MWIR-uh dut! EE-fuh iss AN-im dum. kahd iss AN-im dut? | conversation: Hello! My name is Aoife. What's your name? |  |
 | `94935018bf` | Niamh is ainm dom. Conas atá tú? | NEE-uv iss AN-im dum. KUN-us uh-TAW too? | conversation: My name is Niamh. How are you? |  |
-| `d5f3714555` | Go maith, go raibh maith agat. Agus tú féin? | guh mah, guh rev mah AH-gut. AH-gus too hayn? | conversation: Fine, thank you. And you? |  |
+| `d5f3714555` | Go maith, go raibh maith agat. Agus tú féin? | guh mah, guh rev mah AH-gut. AH-gus too fayn? | conversation: Fine, thank you. And you? |  |
 | `d795e67790` | Go maith. Tá áthas orm bualadh leat. | guh mah. taw AW-hus UR-um BOO-uh-luh lat. | conversation: Fine. Nice to meet you. |  |
 | `c1022d28ad` | Slán anois! | slawn uh-NISH! | conversation: Goodbye now! |  |
 
@@ -42,7 +42,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 
 | File name | Irish | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
-| `84fd84d10f` | Gabh mo leithscéal! | gow muh LESH-kayl! | excuse me! |  |
+| `84fd84d10f` | Gabh mo leithscéal! | gahv muh LESH-kayl! | excuse me! |  |
 | `2be39efd83` | Tá brón orm. | taw brohn UR-um. | sorry |  |
 | `fa16dd1822` | Tá. | taw. | yes (it is) |  |
 | `16aec99afd` | An bhfuil …? | un will …? | example in the note for: yes (it is) |  |
@@ -59,17 +59,17 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `c4513d8d38` | ní | nee | example in the note for: I don't understand |  |
 | `ab1132f908` | An bhfuil Béarla agat? | un will BAYR-luh AH-gut? | do you speak English? |  |
 | `b40108fa22` | Tá beagán Gaeilge agam. | taw BYUH-gawn GAYL-guh AH-gum. | I speak a little Irish |  |
-| `12d116e11a` | Labhair go mall, le do thoil. | LOW-ir guh mawl, leh duh hull. | please speak slowly |  |
+| `12d116e11a` | Labhair go mall, le do thoil. | LOW-ir guh mahl, leh duh hull. | please speak slowly |  |
 | `a382d66a85` | Arís, le do thoil. | uh-REESH, leh duh hull. | again, please |  |
 | `1069f607fa` | Níl a fhios agam. | neel uh iss AH-gum. | I don't know |  |
 | `c1ef9d929f` | Tá a fhios agam. | taw uh iss AH-gum. | I know |  |
 | `daec02363a` | Cad is brí leis sin? | kahd iss bree lesh shin? | what does this mean? |  |
 | `39378b06ea` | Conas a déarfá é sin i nGaeilge? | KUN-us uh JAYR-haw ay shin ih NGAYL-guh? | how would you say that in Irish? |  |
 | `0f69828ce7` | Cinnte! | KIN-chuh! | of course, certainly |  |
-| `d1770a748c` | Gabh mo leithscéal, cá bhfuil an stáisiún? | gow muh LESH-kayl, kaw will un STAW-shoon? | conversation: Excuse me, where is the station? |  |
+| `d1770a748c` | Gabh mo leithscéal, cá bhfuil an stáisiún? | gahv muh LESH-kayl, kaw will un STAW-shoon? | conversation: Excuse me, where is the station? |  |
 | `0f624c5a94` | Tá brón orm, ní thuigim. | taw brohn UR-um, nee HIG-im. | conversation: Sorry, I don't understand. |  |
 | `e37197a757` | An bhfuil Gaeilge agat? | un will GAYL-guh AH-gut? | conversation: Do you speak Irish? |  |
-| `ec2ded6c3c` | Tá beagán Gaeilge agam. Labhair go mall, le do thoil. | taw BYUH-gawn GAYL-guh AH-gum. LOW-ir guh mawl, leh duh hull. | conversation: I speak a little Irish. Please speak slowly. |  |
+| `ec2ded6c3c` | Tá beagán Gaeilge agam. Labhair go mall, le do thoil. | taw BYUH-gawn GAYL-guh AH-gum. LOW-ir guh mahl, leh duh hull. | conversation: I speak a little Irish. Please speak slowly. |  |
 | `e7e3c94bdd` | Cá bhfuil an stáisiún? | kaw will un STAW-shoon? | conversation: Where is the station? |  |
 | `93957a0214` | Níl a fhios agam. Tá brón orm. | neel uh iss AH-gum. taw brohn UR-um. | conversation: I don't know. Sorry. |  |
 | `71877caf84` | Is cuma. Go raibh maith agat! | iss KUM-uh. guh rev mah AH-gut! | conversation: It doesn't matter. Thank you! |  |
@@ -120,8 +120,8 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `37b944f218` | airgead tirim | AR-i-gid CHIR-im | example in the note for: cash only |  |
 | `503485fa69` | An bille, le do thoil. | un BIL-uh, leh duh hull. | the bill, please |  |
 | `848f74a100` | Admháil, le do thoil. | AD-wawl, leh duh hull. | a receipt, please |  |
-| `aa5dee52b9` | Níl mála uaim. | neel MAW-luh WEM. | I don't need a bag |  |
-| `c02a4e190b` | Uaim | WEM | example in the note for: I don't need a bag |  |
+| `aa5dee52b9` | Níl mála uaim. | neel MAW-luh OO-im. | I don't need a bag |  |
+| `c02a4e190b` | Uaim | OO-im | example in the note for: I don't need a bag |  |
 | `5be47b6fa6` | Coinnigh an tsóinseáil! | KIN-ee un TOHN-shawl! | keep the change! |  |
 | `643a100b5f` | Níl aon airgead agam. | neel ayn AR-i-gid AH-gum. | I don't have any money |  |
 | `5652adf955` | Cá bhfuil an meaisín bainc? | kaw will un MASH-een bank? | where is a cash machine? |  |
@@ -146,12 +146,12 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `a10ab952c8` | Ar mhaith …? | erʸ wah …? | example in the note for: yes, I would |  |
 | `d261a2ccbb` | ba mhaith | buh wah | example in the note for: yes, I would |  |
 | `4badd113a1` | Níor mhaith, go raibh maith agat. | neer wah, guh rev mah AH-gut. | no, thank you (I wouldn't like any) |  |
-| `e630d019bc` | Tá am agam. | taw awm AH-gum. | I have time |  |
-| `8de48612af` | Níl am agam. | neel awm AH-gum. | I don't have time |  |
+| `e630d019bc` | Tá am agam. | taw ahm AH-gum. | I have time |  |
+| `8de48612af` | Níl am agam. | neel ahm AH-gum. | I don't have time |  |
 | `47d2c33b10` | Is féidir liom. | iss FAY-jir lum. | I can |  |
 | `a88bcc6813` | Ní féidir liom. | nee FAY-jir lum. | I can't |  |
 | `93d03433e5` | An féidir liom teacht isteach? | un FAY-jir lum chakht ish-CHAKH? | may I come in? |  |
-| `5ae95f52a1` | Tá cabhair uaim. | taw KOW-ir WEM. | I need help |  |
+| `5ae95f52a1` | Tá cabhair uaim. | taw KOW-ir OO-im. | I need help |  |
 | `4207fb9443` | An bhfuil uisce agat? | un will ISH-kuh AH-gut? | do you have water? |  |
 | `4fe8fb14bf` | Is maith liom é. | iss mah lum ay. | I like it |  |
 | `a03217730f` | Is maith liom caife. | iss mah lum KAF-ay. | I like coffee |  |
@@ -160,8 +160,8 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `7d07d5ae63` | Ba mhaith liom dul abhaile. | buh wah lum dull uh-WAL-yuh. | I'd like to go home |  |
 | `c754d9a1d6` | Tar isteach! Ar mhaith leat caife? | tar ish-CHAKH! erʸ wah lat KAF-ay? | conversation: Come in! Would you like some coffee? |  |
 | `0857557914` | Níor mhaith, go raibh maith agat. Ba mhaith liom uisce. | neer wah, guh rev mah AH-gut. buh wah lum ISH-kuh. | conversation: No, thank you. I'd like some water. |  |
-| `58435d5317` | Seo uisce. An bhfuil am agat? An rachaimid go dtí an phictiúrlann? | shuh ISH-kuh. un will awm AH-gut? un RAKH-i-mij guh jee un FIK-choor-lun? | conversation: Here's some water. Do you have time? Shall we go to the cinema? |  |
-| `8b9b180452` | Is maith liom scannáin, ach níl am agam inniu. | iss mah lum SKAHN-awn, ahkh neel awm AH-gum in-YUV. | conversation: I like films, but I don't have time today. |  |
+| `58435d5317` | Seo uisce. An bhfuil am agat? An rachaimid go dtí an phictiúrlann? | shuh ISH-kuh. un will ahm AH-gut? un RAKH-i-mij guh jee un FIK-choor-lun? | conversation: Here's some water. Do you have time? Shall we go to the cinema? |  |
+| `8b9b180452` | Is maith liom scannáin, ach níl am agam inniu. | iss mah lum SKAHN-awn, ahkh neel ahm AH-gum in-YOO. | conversation: I like films, but I don't have time today. |  |
 | `678ed7514d` | Cén fáth? | kayn faw? | conversation: Why? |  |
 | `b56c57ef3c` | Tá orm dul abhaile. | taw UR-um dull uh-WAL-yuh. | conversation: I have to go home. |  |
 
@@ -204,7 +204,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `9098b6271b` | Uisce fuar. | ISH-kuh FOO-ur. | cold water |  |
 | `204014dc91` | Cad a mholfá? | kahd uh WUL-uh-haw? | what do you recommend? |  |
 | `8bff9062e8` | Pionta beorach, le do thoil. | PYUN-tuh BYOH-rukh, leh duh hull. | a pint of beer, please |  |
-| `9e59a9b979` | leann dubh | lyown duv | example in the note for: a pint of beer, please |  |
+| `9e59a9b979` | leann dubh | lyan duv | example in the note for: a pint of beer, please |  |
 | `1de596874d` | Gan siúcra. | gahn SHOO-kruh. | without sugar |  |
 | `251048f049` | Le bainne. | leh BAN-yuh. | with milk |  |
 | `1f66ef824a` | Beagán eile. | BYUH-gawn EL-uh. | a little more |  |
@@ -215,13 +215,13 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `c17d037e58` | Cá bhfuil an leithreas? | kaw will un LEH-riss? | where is the toilet? |  |
 | `98763e2236` | fir | fir | example in the note for: where is the toilet? |  |
 | `dba0d72675` | mná | mnaw | example in the note for: where is the toilet? |  |
-| `0614b67b99` | Le tabhairt liom, le do thoil. | leh TOO-irtch lum, leh duh hull. | to take away, please |  |
+| `0614b67b99` | Le tabhairt liom, le do thoil. | leh tohrtch lum, leh duh hull. | to take away, please |  |
 | `d154279184` | Tráthnóna maith duit! Cad ba mhaith leat? | traw-NOH-nuh mah dut! kahd buh wah lat? | conversation: Good evening! What would you like? |  |
 | `e7d100de30` | Pionta beorach, le do thoil. Agus an biachlár. | PYUN-tuh BYOH-rukh, leh duh hull. AH-gus un BEE-uh-khlawr. | conversation: A pint of beer, please. And the menu. |  |
 | `47dc853edb` | Seo duit. Aon rud eile? | shuh dut. ayn rud EL-uh? | conversation: Here you are. Anything else? |  |
-| `de51670651` | Tá an stobhach an-mhaith inniu. | taw un STOW-ukh AHN-WAH in-YUV. | conversation: The stew is very good today. |  |
+| `de51670651` | Tá an stobhach an-mhaith inniu. | taw un STOW-ukh AHN-WAH in-YOO. | conversation: The stew is very good today. |  |
 | `7c232d35be` | Beidh an stobhach agam. | bay un STOW-ukh AH-gum. | conversation: I'll have the stew. |  |
-| `438db1ce7b` | Seo duit. Bain sult as! | shuh dut. bwin sult ahss! | conversation: Here you are. Enjoy it! |  |
+| `438db1ce7b` | Seo duit. Bain sult as! | shuh dut. ban sult ahss! | conversation: Here you are. Enjoy it! |  |
 | `676924bffe` | Bhí sé an-bhlasta! An bille, le do thoil. | vee shay AHN-WLAHS-tuh! un BIL-uh, leh duh hull. | conversation: It was delicious! The bill, please. |  |
 
 ## Unit 8 · Food
@@ -230,9 +230,9 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 |---|---|---|---|---|
 | `95d930c74e` | Tá ocras orm. | taw UK-russ UR-um. | I'm hungry |  |
 | `05d4982450` | Tá tart orm. | taw tart UR-um. | I'm thirsty |  |
-| `6605b9885b` | Bain sult as! | bwin sult ahss! | enjoy it! |  |
+| `6605b9885b` | Bain sult as! | ban sult ahss! | enjoy it! |  |
 | `d8906d3b71` | Arán. | uh-RAWN. | bread |  |
-| `7acb5b7c12` | Arán donn agus im. | uh-RAWN down AH-gus im. | brown bread and butter |  |
+| `7acb5b7c12` | Arán donn agus im. | uh-RAWN don AH-gus im. | brown bread and butter |  |
 | `3288436b3d` | Stobhach Gaelach. | STOW-ukh GAY-lukh. | Irish stew |  |
 | `3abdce27c6` | Prátaí. | PRAW-tee. | potatoes |  |
 | `f9055419c0` | Feoil. | fyohl. | meat |  |
@@ -262,12 +262,12 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 |---|---|---|---|---|
 | `f27eda8fdc` | Cileagram trátaí, le do thoil. | KIL-uh-grahm TRAW-tee, leh duh hull. | a kilo of tomatoes, please |  |
 | `2cb3dd28ad` | Leathchileagram oinniún. | LAH-hyil-uh-grahm IN-yoon. | half a kilo of onions |  |
-| `f72b5a42e4` | An ceann seo. | un kyown shuh. | this one |  |
-| `08779ed12e` | Ceann | kyown | example in the note for: this one |  |
-| `39629b19ad` | An ceann sin. | un kyown shin. | that one |  |
+| `f72b5a42e4` | An ceann seo. | un kyan shuh. | this one |  |
+| `08779ed12e` | Ceann | kyan | example in the note for: this one |  |
+| `39629b19ad` | An ceann sin. | un kyan shin. | that one |  |
 | `67a394f329` | Taispeáin dom é, le do thoil. | TASH-pawn dum ay, leh duh hull. | show it to me, please |  |
 | `981af6f278` | An bhfuil dath eile agat? | un will dah EL-uh AH-gut? | do you have another colour? |  |
-| `8cd856caad` | An bhfuil ceann níos mó agat? | un will kyown NEE-uss moh AH-gut? | do you have a bigger one? |  |
+| `8cd856caad` | An bhfuil ceann níos mó agat? | un will kyan NEE-uss moh AH-gut? | do you have a bigger one? |  |
 | `eb574671bb` | An féidir liom é a thriail? | un FAY-jir lum ay uh HREE-ul? | can I try it? |  |
 | `acd1ac47c0` | Níl mé ach ag féachaint. | neel may ahkh egʸ FAY-khintch. | I'm just looking |  |
 | `54edf0d927` | An bhfuil sibh oscailte? | un will shiv US-kul-chuh? | are you open? |  |
@@ -281,10 +281,10 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `59721fa3a0` | daor | dayr | example in the note for: it's too expensive |  |
 | `87f19439eb` | ródhaor | ROH-ghayr | example in the note for: it's too expensive |  |
 | `cd42fd578e` | Dia duit! Cad ba mhaith leat? | JEE-uh dut! kahd buh wah lat? | conversation: Hello! What would you like? |  |
-| `6932b3c431` | Tá mé ag lorg geansaí. Taispeáin dom an ceann sin, le do thoil. | taw may egʸ LUR-ug GAN-zee. TASH-pawn dum un kyown shin, leh duh hull. | conversation: I'm looking for a sweater. Show me that one, please. |  |
+| `6932b3c431` | Tá mé ag lorg geansaí. Taispeáin dom an ceann sin, le do thoil. | taw may egʸ LUR-ug GAN-zee. TASH-pawn dum un kyan shin, leh duh hull. | conversation: I'm looking for a sweater. Show me that one, please. |  |
 | `fca779b2cf` | Tá sé seo déanta as olann. Tá sé an-te. | taw shay shuh JAYN-tuh ahss UL-un. taw shay AHN-CHEH. | conversation: This one is made of wool. It's very warm. |  |
-| `8fa4cfed18` | Tá ceann dearg agus ceann glas againn. | taw kyown JAR-ug AH-gus kyown glahss AH-gin. | conversation: We have a red one and a green one. |  |
-| `a19847851e` | Tá an ceann glas go hálainn. Cé mhéad atá air? | taw un kyown glahss guh HAW-lin. kay vayd uh-TAW erʸ? | conversation: The green one is beautiful. How much is it? |  |
+| `8fa4cfed18` | Tá ceann dearg agus ceann glas againn. | taw kyan JAR-ug AH-gus kyan glahss AH-gin. | conversation: We have a red one and a green one. |  |
+| `a19847851e` | Tá an ceann glas go hálainn. Cé mhéad atá air? | taw un kyan glahss guh HAW-lin. kay vayd uh-TAW erʸ? | conversation: The green one is beautiful. How much is it? |  |
 | `b6d7d5bcfd` | Ochtó euro. | UKH-toh YOO-roh. | conversation: Eighty euros. |  |
 | `0c0a670214` | Ceart go leor, tógfaidh mé é. | kyart guh lyohr, TOHG-hee may ay. | conversation: All right, I'll take it. |  |
 
@@ -292,7 +292,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 
 | File name | Irish | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
-| `d9e5e70f94` | Díreach ar aghaidh. | JEE-rukh erʸ IGH-ee. | straight ahead |  |
+| `d9e5e70f94` | Díreach ar aghaidh. | JEE-rukh erʸ igh. | straight ahead |  |
 | `1127f99ad2` | Cas ar chlé. | kahss erʸ khlay. | turn left |  |
 | `bc4438c181` | Cas ar dheis. | kahss erʸ yesh. | turn right |  |
 | `d65cdb5e7a` | Deas | jass | example in the note for: turn right |  |
@@ -307,8 +307,8 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `6a0449d692` | Conas a théim go dtí an trá? | KUN-us uh haym guh jee un traw? | how do I get to the beach? |  |
 | `5fa0d3b70b` | In aice leis an séipéal. | in AK-uh lesh un SHAY-payl. | next to the church |  |
 | `77d3f3c735` | Os comhair an bhainc. | uss KOH-ir un wank. | opposite the bank |  |
-| `28495e8456` | Gabh mo leithscéal, conas a théim go dtí an trá? | gow muh LESH-kayl, KUN-us uh haym guh jee un traw? | conversation: Excuse me, how do I get to the beach? |  |
-| `209b827b7f` | Téigh díreach ar aghaidh agus cas ar chlé. | chay JEE-rukh erʸ IGH-ee AH-gus kahss erʸ khlay. | conversation: Go straight, then turn left. |  |
+| `28495e8456` | Gabh mo leithscéal, conas a théim go dtí an trá? | gahv muh LESH-kayl, KUN-us uh haym guh jee un traw? | conversation: Excuse me, how do I get to the beach? |  |
+| `209b827b7f` | Téigh díreach ar aghaidh agus cas ar chlé. | chay JEE-rukh erʸ igh AH-gus kahss erʸ khlay. | conversation: Go straight, then turn left. |  |
 | `3698638f8b` | Níl, tá sé in aice láimhe. In aice leis an séipéal. | neel, taw shay in AK-uh LAW-vuh. in AK-uh lesh un SHAY-payl. | conversation: No, it's nearby. Next to the church. |  |
 | `2d311c0209` | Taispeáin dom ar an léarscáil é, le do thoil. | TASH-pawn dum erʸ un LAYR-skawl ay, leh duh hull. | conversation: Please show me on the map. |  |
 | `384ceec8aa` | Féach, anseo. | FAY-ukh, un-SHUH. | conversation: Look, here. |  |
@@ -325,11 +325,11 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `fc0a961f34` | Ar an mbus. | erʸ un muss. | on the bus, by bus |  |
 | `540d044f9a` | Cén bus a théann go dtí an stáisiún? | kayn buss uh hayn guh jee un STAW-shoon? | which bus goes to the station? |  |
 | `36bf342bf1` | Cá bhfuil stad an bhus? | kaw will stahd un wuss? | where is the bus stop? |  |
-| `e482aba8e5` | Tá tacsaí uaim. | taw TAHK-see WEM. | I need a taxi |  |
+| `e482aba8e5` | Tá tacsaí uaim. | taw TAHK-see OO-im. | I need a taxi |  |
 | `adde47e82e` | Cathain a fhágann an bád? | ka-HIN uh AW-gun un bawd? | when does the boat leave? |  |
 | `6b4fef91f8` | Go dtí an seoladh seo, le do thoil. | guh jee un SHOH-luh shuh, leh duh hull. | to this address, please |  |
 | `6b79c9ae4e` | Stop anseo, le do thoil. | stup un-SHUH, leh duh hull. | stop here, please |  |
-| `cc6ec4a1b4` | Cén t-ardán? | kayn TAR-dawn? | which platform? |  |
+| `cc6ec4a1b4` | Cén t-ardán? | kayn TAWR-dawn? | which platform? |  |
 | `fe6d9d51c5` | Tá an traein déanach. | taw un trayn JAY-nukh. | the train is late |  |
 | `9846c52a6c` | Cá fhad a thógann sé? | kaw ahd uh HOH-gun shay? | how long does it take? |  |
 | `2815f5e9cb` | An bhfuil an suíochán seo saor? | un will un SEE-khawn shuh sayr? | is this seat free? |  |
@@ -355,7 +355,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `eeb0323af1` | Tá m'eitilt déanach. | taw METCH-iltch JAY-nukh. | my flight is late |  |
 | `de278b273f` | Cá bhfuil an bealach amach? | kaw will un BAL-ukh uh-MAHKH? | where is the way out? |  |
 | `b58ad512a8` | Cá bhfuil an bealach isteach? | kaw will un BAL-ukh ish-CHAKH? | where is the way in? |  |
-| `5f1d297ef8` | Tá cárta SIM uaim. | taw KAWR-tuh sim WEM. | I need a SIM card |  |
+| `5f1d297ef8` | Tá cárta SIM uaim. | taw KAWR-tuh sim OO-im. | I need a SIM card |  |
 | `4722d805d1` | Seo é mo chéad uair anseo. | shuh ay muh hyayd OO-ur un-SHUH. | this is my first time here |  |
 | `93add441f1` | Cá bhfuil tú ag fanacht? | kaw will too egʸ FAHN-ukht? | where are you staying? |  |
 | `f0df0fb4ff` | Tá mé ag fanacht in óstán. | taw may egʸ FAHN-ukht in OHS-tawn. | I'm staying in a hotel |  |
@@ -379,16 +379,16 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `61b0e6792a` | An eochair, le do thoil. | un UKH-ir, leh duh hull. | the key, please |  |
 | `27c2a0421a` | Cad é an pasfhocal don wifi? | kahd ay un PAHSS-uk-ul dun WIGH-figh? | what's the wifi password? |  |
 | `445ceb796a` | Cathain a chaithfidh mé imeacht? | ka-HIN uh KHAH-hee may IM-akht? | when do I have to leave? |  |
-| `ef3212ce83` | Tá tuáille eile uaim. | taw too-AWL-yuh EL-uh WEM. | I need another towel |  |
+| `ef3212ce83` | Tá tuáille eile uaim. | taw too-AWL-yuh EL-uh OO-im. | I need another towel |  |
 | `fc9c5041eb` | Níl aon uisce te ann. | neel ayn ISH-kuh cheh ahn. | there's no hot water |  |
 | `29e70d3e13` | Níl an teas ag obair. | neel un chass egʸ UB-ir. | the heating isn't working |  |
 | `c4e362e74a` | Tá an seomra go deas. | taw un SHOHM-ruh guh jass. | the room is nice |  |
-| `140ab10a86` | Cá bhfuil an t-ardaitheoir? | kaw will un TAR-dee-hohr? | where is the lift? |  |
+| `140ab10a86` | Cá bhfuil an t-ardaitheoir? | kaw will un TAWR-dee-hohr? | where is the lift? |  |
 | `273741455f` | Dia duit. Tá áirithint agam, in ainm Uí Mhurchú. | JEE-uh dut. taw AW-ri-hintch AH-gum, in AN-im ee WUR-uh-khoo. | conversation: Hello. I have a reservation, in the name of Murphy. |  |
 | `dc9ace1164` | Tá, seomra amháin ar feadh oíche amháin. | taw, SHOHM-ruh uh-WAWN erʸ fah EE-hyuh uh-WAWN. | conversation: Yes, one room for one night. |  |
 | `46b71f6c39` | Tá, ón seacht a chlog. | taw, ohn shakht uh khlug. | conversation: Yes, from seven o'clock. |  |
 | `28e1cd40d2` | Tá sé sa seomra. Seo í an eochair. | taw shay suh SHOHM-ruh. shuh ee un UKH-ir. | conversation: It's in the room. Here is the key. |  |
-| `961e96cff0` | Go raibh maith agat. Cá bhfuil an t-ardaitheoir? | guh rev mah AH-gut. kaw will un TAR-dee-hohr? | conversation: Thank you. Where is the lift? |  |
+| `961e96cff0` | Go raibh maith agat. Cá bhfuil an t-ardaitheoir? | guh rev mah AH-gut. kaw will un TAWR-dee-hohr? | conversation: Thank you. Where is the lift? |  |
 
 ## Unit 14 · About you
 
@@ -437,8 +437,8 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `fd3ee90d20` | Mamó agus Daideo. | MAH-moh AH-gus DAJ-oh. | grandma and grandpa |  |
 | `4be84950e3` | Uncail agus aintín. | UNK-il AH-gus AN-cheen. | an uncle and an aunt |  |
 | `ab9c03f955` | Seo é mo chara. | shuh ay muh KHAH-ruh. | this is my friend |  |
-| `8e8250b09b` | Clann mhór. | klown wohr. | a big family, a lot of children |  |
-| `f4896ad5c8` | Clann | klown | example in the note for: a big family, a lot of children |  |
+| `8e8250b09b` | Clann mhór. | klahn wohr. | a big family, a lot of children |  |
+| `f4896ad5c8` | Clann | klahn | example in the note for: a big family, a lot of children |  |
 | `bf881948e3` | Tá mo thuismitheoirí ina gcónaí i gCorcaigh. | taw muh HISH-mi-hohr-ee IN-uh GOH-nee ih GUR-kee. | my parents live in Cork |  |
 | `2f17b085d0` | Go hálainn! Cé hí seo? | guh HAW-lin! kay hee shuh? | conversation: How lovely! Who is this? |  |
 | `753ee6c599` | Mo mham. Agus seo iad mo bheirt dheirfiúracha. | muh wahm. AH-gus shuh EE-ud muh vertch YER-foor-uh-khuh. | conversation: My mum. And these are my two sisters. |  |
@@ -463,23 +463,23 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `de80c9b2d0` | Smaoineamh maith! | SMWEE-nuv mah! | good idea! |  |
 | `26806c1ad8` | An imríonn tú peil? | un im-REE-un too pelʸ? | do you play football? |  |
 | `fba7da11fe` | Tá snámh agam. | taw snawv AH-gum. | I know how to swim |  |
-| `27640ce7dc` | Tá scíth uaim. | taw shkee WEM. | I need a rest |  |
+| `27640ce7dc` | Tá scíth uaim. | taw shkee OO-im. | I need a rest |  |
 | `f06257dffe` | Beidh comhrá againn. | bay KOH-raw AH-gin. | we'll have a chat |  |
 | `91aec6f180` | Téimis ag siúl! | CHAY-mish egʸ shool! | let's go walking! |  |
-| `7e62d55060` | Ar aghaidh linn! | erʸ IGH-ee lin! | let's go! |  |
+| `7e62d55060` | Ar aghaidh linn! | erʸ igh lin! | let's go! |  |
 | `1432a876c7` | Cad is maith leat a dhéanamh? | kahd iss mah lat uh YAY-nuv? | what do you like to do? |  |
 | `ed988635e2` | Cad atá ar siúl agat Dé Domhnaigh? | kahd uh-TAW erʸ shool AH-gut jay DOH-nee? | conversation: What are you doing on Sunday? |  |
 | `d6fafc32bc` | Níl a fhios agam. Agus tusa? | neel uh iss AH-gum. AH-gus TUSS-uh? | conversation: I don't know. You? |  |
 | `03df78f91b` | Tá mé ag dul go dtí seisiún ceoil. An maith leat ceol Gaelach? | taw may egʸ dull guh jee SESH-oon kyohlʸ. un mah lat kyohl GAY-lukh? | conversation: I'm going to a music session. Do you like Irish music? |  |
 | `0a192bb78f` | Is breá liom é! | iss braw lum ay! | conversation: I love it! |  |
 | `e72992dc9a` | Bhuel, tar linn! | wel, tar lin! | conversation: Well, come with us! |  |
-| `97b980a8ae` | Smaoineamh maith! Ar aghaidh linn! | SMWEE-nuv mah! erʸ IGH-ee lin! | conversation: Good idea! Let's go! |  |
+| `97b980a8ae` | Smaoineamh maith! Ar aghaidh linn! | SMWEE-nuv mah! erʸ igh lin! | conversation: Good idea! Let's go! |  |
 
 ## Unit 17 · Days
 
 | File name | Irish | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
-| `3b57f06992` | Inniu. | in-YUV. | today |  |
+| `3b57f06992` | Inniu. | in-YOO. | today |  |
 | `d512ba092e` | Amárach. | uh-MAW-rukh. | tomorrow |  |
 | `4981529ba2` | Inné. | in-YAY. | yesterday |  |
 | `f76a1f2602` | Arú amárach. | AH-roo uh-MAW-rukh. | the day after tomorrow |  |
@@ -490,7 +490,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `b6e7a87173` | Déardaoin, Dé hAoine. | jayr-DEEN, jay HEE-nuh. | on Thursday, on Friday |  |
 | `472c4c3594` | Déardaoin | jayr-DEEN | example in the note for: on Thursday, on Friday |  |
 | `ed3aa762a1` | Dé Sathairn, Dé Domhnaigh. | jay SAH-hirn, jay DOH-nee. | on Saturday, on Sunday |  |
-| `40bccde290` | Cén lá atá inniu ann? | kayn law uh-TAW in-YUV ahn? | what day is it today? |  |
+| `40bccde290` | Cén lá atá inniu ann? | kayn law uh-TAW in-YOO ahn? | what day is it today? |  |
 | `36e69746eb` | An tseachtain seo chugainn. | un CHAKHT-in shuh HUG-in. | next week |  |
 | `dc2c8f89df` | Gach lá. | gahkh law. | every day |  |
 | `5d54f699dc` | Ar maidin. | erʸ MAH-jin. | in the morning |  |
@@ -498,7 +498,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `599680c7b7` | San oíche. | sun EE-hyuh. | at night |  |
 | `491fd54f2c` | Feicfidh mé amárach tú! | FEK-ee may uh-MAW-rukh too! | see you tomorrow! |  |
 | `17dbbfe42a` | Tá mé saor Dé Domhnaigh. | taw may sayr jay DOH-nee. | I'm free on Sunday |  |
-| `58ae8db1dc` | Inniu an Chéadaoin. | in-YUV un HYAY-deen. | conversation: Today is Wednesday. |  |
+| `58ae8db1dc` | Inniu an Chéadaoin. | in-YOO un HYAY-deen. | conversation: Today is Wednesday. |  |
 | `5e1d769737` | Tá mé ag obair amárach. An mbuailfimid le chéile Dé Sathairn? | taw may egʸ UB-ir uh-MAW-rukh. un MOO-il-hi-mij leh HYAY-luh jay SAH-hirn? | conversation: I'm working tomorrow. Shall we meet on Saturday? |  |
 | `e17e47421c` | Ceart go leor. Ar maidin, nó um thráthnóna? | kyart guh lyohr. erʸ MAH-jin, noh um hraw-NOH-nuh? | conversation: All right. In the morning, or in the evening? |  |
 | `f85d28bc2b` | Go maith. Feicfidh mé tú tráthnóna Dé Sathairn! | guh mah. FEK-ee may too traw-NOH-nuh jay SAH-hirn! | conversation: Good. See you on Saturday evening! |  |
@@ -507,8 +507,8 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 
 | File name | Irish | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
-| `c96aee81e2` | Cén t-am é? | kayn tawm ay? | what time is it? |  |
-| `4108c00a85` | Cén t-am? | kayn tawm? | at what time? |  |
+| `c96aee81e2` | Cén t-am é? | kayn tahm ay? | what time is it? |  |
+| `4108c00a85` | Cén t-am? | kayn tahm? | at what time? |  |
 | `2f2b9dbf6b` | A haon a chlog. | uh hayn uh khlug. | one o'clock |  |
 | `cd8df94acc` | Clog | klug | example in the note for: one o'clock |  |
 | `e457033945` | Tá sé a trí a chlog. | taw shay uh tree uh khlug. | it's three o'clock |  |
@@ -516,16 +516,16 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `bed817241a` | Leathuair tar éis a sé. | LAH-hoor tar aysh uh shay. | half past six |  |
 | `ca152f911c` | Ceathrú tar éis a dó. | KA-hroo tar aysh uh doh. | quarter past two |  |
 | `0da800c403` | Ceathrú chun a ceathair. | KA-hroo khun uh KA-hir. | quarter to four |  |
-| `5c7f862c4e` | I gceann cúig nóiméad. | ih gyown KOO-ig NOH-mayd. | in five minutes |  |
-| `9b61ca18cf` | I gceann uaire. | ih gyown OO-ir-uh. | in an hour |  |
+| `5c7f862c4e` | I gceann cúig nóiméad. | ih gyan KOO-ig NOH-mayd. | in five minutes |  |
+| `9b61ca18cf` | I gceann uaire. | ih gyan OO-ir-uh. | in an hour |  |
 | `3279d58a32` | Anois. | uh-NISH. | now |  |
 | `259a36cc57` | Nóiméad amháin! | NOH-mayd uh-WAWN! | one moment! |  |
 | `ea69f07ea6` | Níos déanaí. | NEE-uss JAY-nee. | later |  |
 | `98f7c8506f` | Tá sé déanach. | taw shay JAY-nukh. | it's late |  |
-| `8b54162802` | Cén t-am a thosaíonn an scannán? | kayn tawm uh HUSS-ee-un un SKAHN-awn? | conversation: What time does the film start? |  |
+| `8b54162802` | Cén t-am a thosaíonn an scannán? | kayn tahm uh HUSS-ee-un un SKAHN-awn? | conversation: What time does the film start? |  |
 | `906a83fe1f` | Ar a seacht. Tá leathuair againn fós. | erʸ uh shakht. taw LAH-hoor AH-gin fohss. | conversation: At seven. We still have half an hour. |  |
 | `c23aa662ff` | Cá bhfuil Niamh? Tá sé déanach. | kaw will NEE-uv? taw shay JAY-nukh. | conversation: Where is Niamh? It's getting late. |  |
-| `7fa76ef5b5` | Beidh sí anseo i gceann cúig nóiméad. | bay shee un-SHUH ih gyown KOO-ig NOH-mayd. | conversation: She'll come in five minutes. |  |
+| `7fa76ef5b5` | Beidh sí anseo i gceann cúig nóiméad. | bay shee un-SHUH ih gyan KOO-ig NOH-mayd. | conversation: She'll come in five minutes. |  |
 
 ## Unit 19 · Weather
 
@@ -533,11 +533,11 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 |---|---|---|---|---|
 | `2527425f2d` | Tá sé te. | taw shay cheh. | it's warm |  |
 | `9011073be2` | Tá sé an-te. | taw shay AHN-CHEH. | it's very hot |  |
-| `d26f2e3070` | Tá sé fuar inniu. | taw shay FOO-ur in-YUV. | it's cold today |  |
+| `d26f2e3070` | Tá sé fuar inniu. | taw shay FOO-ur in-YOO. | it's cold today |  |
 | `104787cc93` | Tá sé ag cur báistí. | taw shay egʸ kur BAWSH-chee. | it's raining |  |
 | `cab134cb6a` | Tóg scáth báistí! | tohg skaw BAWSH-chee! | take an umbrella! |  |
 | `8e8bae3bee` | Tá sé ag cur sneachta. | taw shay egʸ kur SHNAKH-tuh. | it's snowing |  |
-| `282e653457` | Tá gaoth mhór ann. | taw gee wohr ahn. | there's a strong wind |  |
+| `282e653457` | Tá gaoth mhór ann. | taw gwee wohr ahn. | there's a strong wind |  |
 | `4879ea04ca` | Lá bog. | law bug. | a soft day (warm and drizzly) |  |
 | `3e64f0daf3` | Samhradh. | SOW-ruh. | summer |  |
 | `50da79cae8` | Geimhreadh. | GEV-ruh. | winter |  |
@@ -563,12 +563,12 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `b327d963f0` | Tá imní orm. | taw IM-nee UR-um. | I'm worried |  |
 | `d5439abebf` | Tá eagla orm. | taw AHG-luh UR-um. | I'm scared |  |
 | `52f46e817d` | Ná bí buartha! | naw bee BOOR-huh! | don't worry! |  |
-| `47fa0213c8` | Cad a tharla? | kahd uh HAR-luh? | what happened? |  |
+| `47fa0213c8` | Cad a tharla? | kahd uh HAWR-luh? | what happened? |  |
 | `18af65541e` | Tá fearg orm. | taw FAR-ug UR-um. | I'm angry |  |
-| `200c0bc777` | Airím uaim thú. | AR-eem WEM hoo. | I miss you |  |
+| `200c0bc777` | Airím uaim thú. | AR-eem OO-im hoo. | I miss you |  |
 | `a589acc80a` | Tá grá agam duit. | taw graw AH-gum dut. | I love you |  |
 | `e545596b36` | Tá mé gnóthach. | taw may GNOH-hukh. | I'm busy |  |
-| `99642b90cd` | Airím uaim mo mham. Tá sí i gCorcaigh. | AR-eem WEM muh wahm. taw shee ih GUR-kee. | conversation: I miss mum. She's in Cork. |  |
+| `99642b90cd` | Airím uaim mo mham. Tá sí i gCorcaigh. | AR-eem OO-im muh wahm. taw shee ih GUR-kee. | conversation: I miss mum. She's in Cork. |  |
 | `2ecd4081fd` | Ná bí buartha. Cuir glaoch uirthi! | naw bee BOOR-huh. kir glay-ukh ER-hee! | conversation: Don't worry. Call her! |  |
 | `4d939bdef2` | Ceart go leor, cuirfidh mé glaoch uirthi anois. | kyart guh lyohr, KIR-hee may glay-ukh ER-hee uh-NISH. | conversation: All right, I'll call right away. |  |
 | `44308f84f2` | Maith thú! | mah hoo! | conversation: Well done! |  |
@@ -581,7 +581,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `37b21f97da` | Tá pian i mo bholg. | taw PEE-un ih muh WUL-ug. | I have a pain in my stomach |  |
 | `d9c83d1676` | Tá pian agam anseo. | taw PEE-un AH-gum un-SHUH. | I have a pain here |  |
 | `e7c4688660` | Tá mé tinn. | taw may chin. | I'm ill |  |
-| `ff1b4df3f3` | Tá dochtúir uaim. | taw dukh-TOOR WEM. | I need a doctor |  |
+| `ff1b4df3f3` | Tá dochtúir uaim. | taw dukh-TOOR OO-im. | I need a doctor |  |
 | `5c62fdbbe0` | Cá bhfuil an chógaslann? | kaw will un KHOH-guss-lun? | where is a pharmacy? |  |
 | `57a43bdf01` | Tá fiabhras orm. | taw FEE-uv-russ UR-um. | I have a fever |  |
 | `a991929816` | Tá slaghdán orm. | taw SLIGH-dawn UR-um. | I have a cold |  |
@@ -595,7 +595,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `3abdd6ce49` | An bhfuil casacht ort? | un will KAH-sukht urt? | conversation: Do you have a cough? |  |
 | `e9be5f57a1` | Beagán. | BYUH-gawn. | conversation: A little. |  |
 | `b8e8585bc1` | Tóg an leigheas seo. Agus lig do scíth. | tohg un lyighss shuh. AH-gus lig duh shkee. | conversation: Take this medicine. And rest. |  |
-| `2f6404c426` | An bhfuil dochtúir uaim? | un will dukh-TOOR WEM? | conversation: Do I need a doctor? |  |
+| `2f6404c426` | An bhfuil dochtúir uaim? | un will dukh-TOOR OO-im? | conversation: Do I need a doctor? |  |
 | `a143a47ac6` | Má bhíonn fiabhras ort amárach, tá. | maw VEE-un FEE-uv-russ urt uh-MAW-rukh, taw. | conversation: If you have a fever tomorrow, yes. |  |
 
 ## Unit 22 · On the phone
@@ -603,11 +603,11 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | File name | Irish | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
 | `69951453e3` | Heileo? | heh-LOH? | hello? (on the phone) |  |
-| `a0cbca9b02` | Cé atá ag caint? | kay uh-TAW egʸ kintch? | who's calling? |  |
+| `a0cbca9b02` | Cé atá ag caint? | kay uh-TAW egʸ kighntch? | who's calling? |  |
 | `1d807e6c25` | An féidir liom labhairt le hÁine? | un FAY-jir lum LOW-irtch leh HAWN-yuh? | could I speak to Áine? |  |
 | `f296443e9c` | Fan nóiméad, le do thoil. | fahn NOH-mayd, leh duh hull. | wait a moment, please |  |
 | `7c36580e39` | Cuir glaoch orm! | kir glay-ukh UR-um! | call me! |  |
-| `345e878768` | Labhair níos airde, le do thoil. | LOW-ir NEE-uss AR-juh, leh duh hull. | please speak louder |  |
+| `345e878768` | Labhair níos airde, le do thoil. | LOW-ir NEE-uss AWR-juh, leh duh hull. | please speak louder |  |
 | `29cd3bebee` | Uimhir mhícheart. | IV-ir VEE-hyart. | wrong number |  |
 | `96b5c981c4` | Cuirfidh mé teachtaireacht chugat. | KIR-hee may CHAKHT-ir-ukht HUG-ut. | I'll send you a message |  |
 | `990d813c8a` | Tá mo ghuthán marbh. | taw muh GHUH-hawn MAR-uv. | my phone is dead |  |
@@ -639,7 +639,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `082c1c5786` | Abhainn. | OW-in. | a river |  |
 | `19d3ca0dc0` | Ar an oileán. | erʸ un IL-awn. | on the island |  |
 | `560e3a54ac` | Ar an gcearnóg. | erʸ un GYAR-nohg. | on the square |  |
-| `1ac03cf84f` | Gabh mo leithscéal, cá bhfuil an músaem? | gow muh LESH-kayl, kaw will un moo-SAYM? | conversation: Excuse me, where is the museum? |  |
+| `1ac03cf84f` | Gabh mo leithscéal, cá bhfuil an músaem? | gahv muh LESH-kayl, kaw will un moo-SAYM? | conversation: Excuse me, where is the museum? |  |
 | `2f2c722a42` | Os comhair na habhann. | uss KOH-ir nuh HOW-un. | conversation: Across from the river. |  |
 | `14751928c1` | An féidir grianghraif a ghlacadh ann? | un FAY-jir GREE-un-ghrif uh GHLAH-kuh ahn? | conversation: Can one take photos there? |  |
 | `9946065740` | Cinnte! Go hálainn! | KIN-chuh! guh HAW-lin! | conversation: Of course! Beautiful! |  |
@@ -703,11 +703,11 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 |---|---|---|---|---|
 | `8b1c03a3f8` | Tar isteach! | tar ish-CHAKH! | come in! |  |
 | `68bd6eec13` | Suigh síos! | sih SHEE-uss! | sit down! |  |
-| `d71f3c1ad9` | Ar cheart dom mo bhróga a bhaint díom? | erʸ hyart dum muh WROH-guh uh wintch JEE-um? | should I take my shoes off? |  |
+| `d71f3c1ad9` | Ar cheart dom mo bhróga a bhaint díom? | erʸ hyart dum muh WROH-guh uh wantch JEE-um? | should I take my shoes off? |  |
 | `98575e1789` | Bróg | brohg | example in the note for: should I take my shoes off? |  |
 | `b4b9891cdb` | Tá do theach go hálainn. | taw duh hahkh guh HAW-lin. | your house is beautiful |  |
 | `932ac59922` | Sa chistin. | suh HYISH-chin. | in the kitchen |  |
-| `4e39a06954` | Déan tú féin compordach! | jayn too hayn kum-POHR-dukh! | make yourself comfortable! |  |
+| `4e39a06954` | Déan tú féin compordach! | jayn too fayn kum-POHR-dukh! | make yourself comfortable! |  |
 | `6e63d40b19` | Tae nó caife? | tay noh KAF-ay? | tea or coffee? |  |
 | `9cd135c0e5` | Dúisigh! | DOO-shee! | wake up! |  |
 | `46bb02db7a` | Tá an dinnéar réidh. | taw un jin-AYR ray. | dinner is ready |  |
@@ -715,12 +715,12 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `3a592043e1` | An féidir liom cabhrú leat? | un FAY-jir lum KOW-roo lat? | can I help you? |  |
 | `a0e47e4cc2` | Múch an solas. | mookh un SUL-uss. | turn off the light |  |
 | `9107635a62` | Go raibh maith agat as gach rud. | guh rev mah AH-gut ahss gahkh rud. | thank you for everything |  |
-| `fff119f1c1` | Níl aon tinteán mar do thinteán féin. | neel ayn CHIN-chawn mar duh HIN-chawn hayn. | there's no place like home |  |
+| `fff119f1c1` | Níl aon tinteán mar do thinteán féin. | neel ayn CHIN-chawn mar duh HIN-chawn fayn. | there's no place like home |  |
 | `82abfa47e3` | Tar isteach! Suigh síos. | tar ish-CHAKH! sih SHEE-uss. | conversation: Come in! Please sit down. |  |
-| `9eac730aa9` | Níl gá leis. Déan tú féin compordach! | neel gaw lesh. jayn too hayn kum-POHR-dukh! | conversation: There's no need. Make yourself comfortable! |  |
+| `9eac730aa9` | Níl gá leis. Déan tú féin compordach! | neel gaw lesh. jayn too fayn kum-POHR-dukh! | conversation: There's no need. Make yourself comfortable! |  |
 | `40dece8bb6` | Go raibh maith agat. Tae nó caife? | guh rev mah AH-gut. tay noh KAF-ay? | conversation: Thank you. Tea or coffee? |  |
 | `44b1a0f193` | Tae, le do thoil. An féidir liom cabhrú leat? | tay, leh duh hull. un FAY-jir lum KOW-roo lat? | conversation: Tea, please. Can I help you? |  |
-| `78f8ed41cc` | Ní féidir! Tá an dinnéar réidh. Bain sult as! | nee FAY-jir! taw un jin-AYR ray. bwin sult ahss! | conversation: You can't! Dinner is ready. Enjoy it! |  |
+| `78f8ed41cc` | Ní féidir! Tá an dinnéar réidh. Bain sult as! | nee FAY-jir! taw un jin-AYR ray. ban sult ahss! | conversation: You can't! Dinner is ready. Enjoy it! |  |
 
 ## Unit 27 · Problems
 
@@ -728,8 +728,8 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 |---|---|---|---|---|
 | `79e8bbb4d1` | Tá fadhb agam. | taw fighb AH-gum. | I have a problem |  |
 | `69788d8d8d` | Goideadh mo ghuthán. | GUJ-uh muh GHUH-hawn. | my phone has been stolen |  |
-| `5182d344de` | Cá bhfuil na gardaí? | kaw will nuh GAHR-dee? | where are the police? |  |
-| `489d41d978` | Garda Síochána | GAHR-duh SHEE-khaw-nuh | example in the note for: where are the police? |  |
+| `5182d344de` | Cá bhfuil na gardaí? | kaw will nuh GAWR-dee? | where are the police? |  |
+| `489d41d978` | Garda Síochána | GAWR-duh SHEE-khaw-nuh | example in the note for: where are the police? |  |
 | `965502a666` | Cad a dhéanfaidh mé anois? | kahd uh YAYN-hee may uh-NISH? | what should I do now? |  |
 | `3eca76c1c1` | An gcabhróidh tú liom? | un GOW-roh-ee too lum? | will you help me? |  |
 | `14dc7bc5aa` | Tá botún anseo. | taw buh-TOON un-SHUH. | there's a mistake here |  |
@@ -806,8 +806,8 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `5816e860ed` | uaine | OON-yuh | example in the note for: red, green |  |
 | `965d3793fd` | Gorm, buí. | GUR-um, bwee. | blue, yellow |  |
 | `e366a23c86` | Te agus fuar. | cheh AH-gus FOO-ur. | hot and cold |  |
-| `fe9bb9ed28` | Tapa agus mall. | TAH-puh AH-gus mawl. | fast and slow |  |
-| `036fb469a2` | Ard agus íseal. | ahrd AH-gus EE-shul. | high and low |  |
+| `fe9bb9ed28` | Tapa agus mall. | TAH-puh AH-gus mahl. | fast and slow |  |
+| `036fb469a2` | Ard agus íseal. | awrd AH-gus EE-shul. | high and low |  |
 | `4f81403b81` | Tá an seomra glan. | taw un SHOHM-ruh glahn. | the room is clean |  |
 | `1416b2cf72` | Tá an bóthar fada. | taw un BOH-hur FAH-duh. | the road is long |  |
 | `67a669de79` | Cén dath atá air? | kayn dah uh-TAW erʸ? | what colour is it? |  |
@@ -815,21 +815,21 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `e4c6617c58` | An- | un- | example in the note for: very good |  |
 | `b9a5b65efc` | an-mhaith | AHN-WAH | example in the note for: very good |  |
 | `bd2afa6784` | an-te | AHN-CHEH | example in the note for: very good |  |
-| `569cb7b2b4` | Cé acu is fearr? An ceann mór nó an ceann beag? | kay AH-kuh iss far? un kyown mohr noh un kyown byug? | conversation: Which one is better? The big one or the small one? |  |
-| `f566e83fbf` | Tá an ceann mór go hálainn, ach tá sé daor. | taw un kyown mohr guh HAW-lin, ahkh taw shay dayr. | conversation: The big one is beautiful, but expensive. |  |
-| `721e52b376` | Agus an ceann beag? | AH-gus un kyown byug? | conversation: And the small one? |  |
+| `569cb7b2b4` | Cé acu is fearr? An ceann mór nó an ceann beag? | kay AH-kuh iss far? un kyan mohr noh un kyan byug? | conversation: Which one is better? The big one or the small one? |  |
+| `f566e83fbf` | Tá an ceann mór go hálainn, ach tá sé daor. | taw un kyan mohr guh HAW-lin, ahkh taw shay dayr. | conversation: The big one is beautiful, but expensive. |  |
+| `721e52b376` | Agus an ceann beag? | AH-gus un kyan byug? | conversation: And the small one? |  |
 | `b9b41ca38c` | Tá sé saor, ach tá cuma sean air. | taw shay sayr, ahkh taw KUM-uh shan erʸ. | conversation: The small one is cheap, but it looks old. |  |
 | `28bf98abd9` | Cad iad na dathanna atá ann? | kahd EE-ud nuh DAH-huh-nuh uh-TAW ahn? | conversation: What colours are there? |  |
-| `331cdd036e` | Gorm agus dearg. Tóg an ceann dearg! | GUR-um AH-gus JAR-ug. tohg un kyown JAR-ug! | conversation: Blue and red. Take the red one! |  |
+| `331cdd036e` | Gorm agus dearg. Tóg an ceann dearg! | GUR-um AH-gus JAR-ug. tohg un kyan JAR-ug! | conversation: Blue and red. Take the red one! |  |
 
 ## Unit 31 · What happened (the past)
 
 | File name | Irish | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
-| `e077578cc5` | Chuaigh mé. | KHOO-ig may. | I went |  |
+| `e077578cc5` | Chuaigh mé. | KHOO-ee may. | I went |  |
 | `199e75e6b0` | Tháinig mé. | HAW-nig may. | I came |  |
 | `5b035a1955` | Chonaic mé. | KHUN-ik may. | I saw |  |
-| `ef2672325a` | Chuaigh mé go Corcaigh. | KHOO-ig may guh KUR-kee. | I went to Cork |  |
+| `ef2672325a` | Chuaigh mé go Corcaigh. | KHOO-ee may guh KUR-kee. | I went to Cork |  |
 | `2a1d943bdb` | Bhí mé ag obair inné. | vee may egʸ UB-ir in-YAY. | I was working yesterday |  |
 | `08f83968f5` | Cad a rinne tú inné? | kahd uh RIN-yuh too in-YAY? | what did you do yesterday? |  |
 | `c848f56c3a` | D'ith mé iasc. | jih may EE-usk. | I ate fish |  |
@@ -844,7 +844,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `ec96be8159` | Chodail mé go maith. | KHUD-il may guh mah. | I slept well |  |
 | `600af774d7` | Bhí mé i gCorcaigh. | vee may ih GUR-kee. | conversation: I was in Cork. |  |
 | `0947108b15` | Dáiríre? Conas a bhí sé? | daw-REE-ruh? KUN-us uh vee shay? | conversation: Really? How was it? |  |
-| `12bdaa21c5` | Ar fheabhas! Chuaigh mé ar an traein. | erʸ OW-uss! KHOO-ig may erʸ un trayn. | conversation: Excellent! I went by train. |  |
+| `12bdaa21c5` | Ar fheabhas! Chuaigh mé ar an traein. | erʸ OW-uss! KHOO-ee may erʸ un trayn. | conversation: Excellent! I went by train. |  |
 | `0a10ff9fdd` | Cad a d'ith tú? | kahd uh jih too? | conversation: What did you eat? |  |
 | `4ec876e7d6` | D'ith mé a lán éisc! | jih may uh lawn ayshk! | conversation: I ate a lot of fish! |  |
 
@@ -902,9 +902,9 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 
 | File name | Irish | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
-| `3f5f3c3c13` | Tá an ceann seo níos mó. | taw un kyown shuh NEE-uss moh. | this one is bigger |  |
+| `3f5f3c3c13` | Tá an ceann seo níos mó. | taw un kyan shuh NEE-uss moh. | this one is bigger |  |
 | `ebc3af071d` | Níos fearr ná é seo. | NEE-uss far naw ay shuh. | better than this |  |
-| `a7306e7695` | Is é seo an ceann is fearr. | iss ay shuh un kyown iss far. | this is the best |  |
+| `a7306e7695` | Is é seo an ceann is fearr. | iss ay shuh un kyan iss far. | this is the best |  |
 | `1da507305d` | Níos fearr | NEE-uss far | example in the note for: this is the best |  |
 | `a9fe599f98` | is fearr | iss far | example in the note for: this is the best |  |
 | `5dd717272e` | An bhfuil aon rud níos saoire agat? | un will ayn rud NEE-uss SEE-ruh AH-gut? | do you have anything cheaper? |  |
@@ -915,13 +915,13 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `ac3504471d` | Difriúil. | JIF-rool. | different |  |
 | `c5c6f3fb0a` | Is fearr liom tae ná caife. | iss far lum tay naw KAF-ay. | I prefer tea to coffee |  |
 | `c4a50e63ad` | Tá sé rómhór. | taw shay ROH-wohr. | it's too big |  |
-| `a4b9e869df` | Tá sé níos airde ná mé. | taw shay NEE-uss AR-juh naw may. | he's taller than me |  |
+| `a4b9e869df` | Tá sé níos airde ná mé. | taw shay NEE-uss AWR-juh naw may. | he's taller than me |  |
 | `2643f018aa` | Gaillimh nó Corcaigh? | GAL-iv noh KUR-kee? | conversation: Galway or Cork? |  |
 | `c88326c3e5` | Tá Gaillimh níos áille ná Corcaigh. | taw GAL-iv NEE-uss AWL-yuh naw KUR-kee. | conversation: Galway is more beautiful than Cork. |  |
 | `dca4161fcb` | Ach tá Corcaigh níos mó. | ahkh taw KUR-kee NEE-uss moh. | conversation: But Cork is bigger. |  |
 | `0fda36522f` | Tá sé sin fíor. Cé acu is saoire? | taw shay shin feer. kay AH-kuh iss SEE-ruh? | conversation: That's true. Which is cheaper? |  |
 | `541942dc29` | Tá Corcaigh níos saoire. Agus tá an ceol go maith ann freisin. | taw KUR-kee NEE-uss SEE-ruh. AH-gus taw un kyohl guh mah ahn FRESH-in. | conversation: Cork is cheaper. And the music is good there too. |  |
-| `812a20fe7d` | Go maith, ar aghaidh linn go Corcaigh! | guh mah, erʸ IGH-ee lin guh KUR-kee! | conversation: All right, let's go to Cork! |  |
+| `812a20fe7d` | Go maith, ar aghaidh linn go Corcaigh! | guh mah, erʸ igh lin guh KUR-kee! | conversation: All right, let's go to Cork! |  |
 
 ## Unit 35 · And, but, because
 
@@ -933,18 +933,18 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `61f19c2fee` | Mar. | mar. | because |  |
 | `3121f8f6e3` | Mar sin. | mar shin. | so; that's why |  |
 | `0caa99a42d` | Má bhíonn sé ag cur báistí, ní thiocfaidh mé. | maw VEE-un shay egʸ kur BAWSH-chee, nee HYUK-ee may. | if it rains, I won't come |  |
-| `28f4d75d39` | Má bhíonn am agam, tiocfaidh mé. | maw VEE-un awm AH-gum, CHUK-ee may. | if I have time, I'll come |  |
+| `28f4d75d39` | Má bhíonn am agam, tiocfaidh mé. | maw VEE-un ahm AH-gum, CHUK-ee may. | if I have time, I'll come |  |
 | `f65f06e98c` | Tá mise ag teacht freisin. | taw MISH-uh egʸ chakht FRESH-in. | I'm coming too |  |
 | `ec8f829309` | Mise freisin. | MISH-uh FRESH-in. | me too |  |
 | `f5d199cade` | Mé | may | example in the note for: me too |  |
 | `e470835a63` | mise | MISH-uh | example in the note for: me too |  |
 | `ebfe98001a` | Amháin. | uh-WAWN. | only |  |
 | `28528b327e` | Fós. | fohss. | still |  |
-| `89fa291c9c` | Mar sin féin. | mar shin hayn. | still, all the same |  |
+| `89fa291c9c` | Mar sin féin. | mar shin fayn. | still, all the same |  |
 | `5fc3397133` | Tá, ach cén fáth? | taw, ahkh kayn faw? | yes, but why? |  |
 | `afb44e5894` | Is é sin le rá… | iss ay shin leh raw… | I mean; that is |  |
 | `dd4a6fa81d` | Is fearr liom caife ná tae. | iss far lum KAF-ay naw tay. | conversation: I like coffee more than tea. |  |
-| `1ff96602f5` | Mise freisin. Ach inniu ba mhaith liom tae. | MISH-uh FRESH-in. ahkh in-YUV buh wah lum tay. | conversation: Me too. But today I want tea. |  |
+| `1ff96602f5` | Mise freisin. Ach inniu ba mhaith liom tae. | MISH-uh FRESH-in. ahkh in-YOO buh wah lum tay. | conversation: Me too. But today I want tea. |  |
 | `0c49992878` | Mar tá tinneas cinn orm. Mar sin, tae le mil. | mar taw CHIN-iss kin UR-um. mar shin, tay leh mil. | conversation: Because I have a headache. So, tea with honey. |  |
 | `9d259c47d6` | Má tá tinneas cinn ort, lig do scíth! | maw taw CHIN-iss kin urt, lig duh shkee! | conversation: If your head hurts, take a rest! |  |
 
@@ -961,17 +961,17 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `a3e823dcf7` | Go tobann. | guh TUB-un. | suddenly |  |
 | `2801f81953` | Sa deireadh. | suh JER-uh. | in the end |  |
 | `0535b35519` | Blianta ó shin. | BLEE-un-tuh oh hin. | years ago |  |
-| `b07f5d7b21` | Chuaigh mé go Conamara anuraidh. | KHOO-ig may guh kun-uh-MAR-uh uh-NUR-ee. | I went to Connemara last year |  |
+| `b07f5d7b21` | Chuaigh mé go Conamara anuraidh. | KHOO-ee may guh kun-uh-MAR-uh uh-NUR-ee. | I went to Connemara last year |  |
 | `2b62733be5` | Bhí sé chomh hálainn sin! | vee shay khoh HAW-lin shin! | it was so beautiful! |  |
 | `243f076849` | Bhuail mé le go leor daoine. | WOO-il may leh guh lyohr DEE-nuh. | I met a lot of people |  |
-| `c8e2830b96` | Cad a tharla ansin? | kahd uh HAR-luh un-SHIN? | and then what happened? |  |
+| `c8e2830b96` | Cad a tharla ansin? | kahd uh HAWR-luh un-SHIN? | and then what happened? |  |
 | `795072c2b6` | Inis dom an scéal! | IN-ish dum un shkayl! | tell me the story! |  |
 | `57a77d52dd` | Ba mhaith liom dul ar ais ann. | buh wah lum dull erʸ ash ahn. | I'd like to go back there |  |
 | `48898c7c68` | Sin é mo scéal, agus má tá bréag ann, bíodh. | shin ay muh shkayl, AH-gus maw taw brayg ahn, BEE-ukh. | that's my story, and if there's a lie in it, so be it (the end) |  |
-| `a4840bfc88` | Agus cad a tharla ansin? Inis dom! | AH-gus kahd uh HAR-luh un-SHIN? IN-ish dum! | conversation: And then what happened? Tell me! |  |
+| `a4840bfc88` | Agus cad a tharla ansin? Inis dom! | AH-gus kahd uh HAWR-luh un-SHIN? IN-ish dum! | conversation: And then what happened? Tell me! |  |
 | `a423cac76e` | Ar dtús bhí an aimsir go breá. Go tobann thosaigh sé ag cur báistí. | erʸ doos vee un AM-shir guh braw. guh TUB-un HUSS-ee shay egʸ kur BAWSH-chee. | conversation: First the weather was fine. Suddenly it started to rain. |  |
 | `a665db3d31` | Agus ansin? | AH-gus un-SHIN? | conversation: Then? |  |
-| `12a1b63c15` | Chuaigh mé go teach tábhairne. Bhuail mé le go leor daoine ann. | KHOO-ig may guh chahkh TAW-wur-nyuh. WOO-il may leh guh lyohr DEE-nuh ahn. | conversation: I went to a pub. I met a lot of people there. |  |
+| `12a1b63c15` | Chuaigh mé go teach tábhairne. Bhuail mé le go leor daoine ann. | KHOO-ee may guh chahkh TAW-wur-nyuh. WOO-il may leh guh lyohr DEE-nuh ahn. | conversation: I went to a pub. I met a lot of people there. |  |
 | `4c71ba761d` | Scéal maith! | shkayl mah! | conversation: A good story! |  |
 
 ## The alphabet
@@ -1014,7 +1014,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | File name | Irish | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
 | `8b165b15eb` | oscailte | US-kul-chuh | Signs in town: Open |  |
-| `33df45bfa6` | dúnta inniu | DOON-tuh in-YUV | Signs in town: Closed today |  |
+| `33df45bfa6` | dúnta inniu | DOON-tuh in-YOO | Signs in town: Closed today |  |
 | `65b5cc041e` | bealach amach | BAL-ukh uh-MAHKH | Signs in town: Exit |  |
 | `2e1a958a5a` | leithreas | LEH-riss | Signs in town: Toilet |  |
 | `3108205f35` | cógaslann | KOH-guss-lun | Signs in town: Pharmacy |  |
@@ -1024,23 +1024,23 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `15189ff0f7` | tá mé pósta, agus tá beirt pháistí agam. | taw may POHSS-tuh, AH-gus taw bertch FAWSH-tee AH-gum. | Aoife introduces herself: I'm married and I have two children. |  |
 | `65cb9701b7` | is maith liom ceol. | iss mah lum kyohl. | Aoife introduces herself: I like music. |  |
 | `3243021870` | téigh go dtí an margadh, le do thoil. | chay guh jee un MAR-uh-guh, leh duh hull. | A shopping list: Please go to the market. |  |
-| `2dd2ed2f8a` | tá arán, bainne agus uibheacha uainn. | taw uh-RAWN, BAN-yuh AH-gus uibheacha uainn. | A shopping list: We need bread, milk and eggs. |  |
+| `2dd2ed2f8a` | tá arán, bainne agus uibheacha uainn. | taw uh-RAWN, BAN-yuh AH-gus IV-uh-khuh OO-in. | A shopping list: We need bread, milk and eggs. |  |
 | `c1fb8cc868` | agus cileagram trátaí. | AH-gus KIL-uh-grahm TRAW-tee. | A shopping list: And a kilo of tomatoes. |  |
-| `06eaf937c2` | ná ceannaigh iasc: tá sé ródhaor. | naw ceannaigh EE-usk: taw shay ROH-ghayr. | A shopping list: Don't buy fish: it's too expensive. |  |
+| `06eaf937c2` | ná ceannaigh iasc: tá sé ródhaor. | naw KYAN-ee EE-usk: taw shay ROH-ghayr. | A shopping list: Don't buy fish: it's too expensive. |  |
 | `4afcedde31` | go raibh maith agat! feicfidh mé tú um thráthnóna. | guh rev mah AH-gut! FEK-ee may too um hraw-NOH-nuh. | A shopping list: Thank you! See you this evening. |  |
 | `38df3614f4` | haigh! tá mé i gCorcaigh anois. | high! taw may ih GUR-kee uh-NISH. | A message from Cork: Hi! I'm in Cork now. |  |
 | `3bb79a47b0` | seo é mo chéad uair anseo, agus tá sé go hálainn. | shuh ay muh hyayd OO-ur un-SHUH, AH-gus taw shay guh HAW-lin. | A message from Cork: This is my first time here, and it's very beautiful. |  |
-| `a1ff7adfeb` | chuaigh mé go dtí an músaem inné. | KHOO-ig may guh jee un moo-SAYM in-YAY. | A message from Cork: Yesterday I went to the museum. |  |
+| `a1ff7adfeb` | chuaigh mé go dtí an músaem inné. | KHOO-ee may guh jee un moo-SAYM in-YAY. | A message from Cork: Yesterday I went to the museum. |  |
 | `1620fa73a8` | tá an bia an-bhlasta, agus tá sé saor. | taw un BEE-uh AHN-WLAHS-tuh, AH-gus taw shay sayr. | A message from Cork: The food is very good, and it's cheap. |  |
 | `28659e4186` | beidh sé ag cur báistí amárach, mar sin tá mé ag fanacht san óstán. | bay shay egʸ kur BAWSH-chee uh-MAW-rukh, mar shin taw may egʸ FAHN-ukht sun OHS-tawn. | A message from Cork: Tomorrow it will rain, so I'm staying at the hotel. |  |
-| `cc4b110824` | airím uaim thú! | AR-eem WEM hoo! | A message from Cork: I miss you! |  |
-| `3f44dd1a6f` | Dia duit, a stór! conas atá tú inniu? | JEE-uh dut, uh stohr! KUN-us uh-TAW too in-YUV? | A message from Grandma: Hello, my dear! How are you today? |  |
-| `b2573b84a3` | deir Mam go bhfuil fiabhras ort. | deir mahm guh will FEE-uv-russ urt. | A message from Grandma: Your mum says you have a fever. |  |
-| `6ccf514559` | ól tae agus codail go leor. | ohl tay AH-gus codail guh lyohr. | A message from Grandma: Drink tea and sleep a lot. |  |
+| `cc4b110824` | airím uaim thú! | AR-eem OO-im hoo! | A message from Cork: I miss you! |  |
+| `3f44dd1a6f` | Dia duit, a stór! conas atá tú inniu? | JEE-uh dut, uh stohr! KUN-us uh-TAW too in-YOO? | A message from Grandma: Hello, my dear! How are you today? |  |
+| `b2573b84a3` | deir Mam go bhfuil fiabhras ort. | jerʸ mahm guh will FEE-uv-russ urt. | A message from Grandma: Your mum says you have a fever. |  |
+| `6ccf514559` | ól tae agus codail go leor. | ohl tay AH-gus KUD-il guh lyohr. | A message from Grandma: Drink tea and sleep a lot. |  |
 | `bf7d4a2e14` | ná téigh ag obair amárach. | naw chay egʸ UB-ir uh-MAW-rukh. | A message from Grandma: Don't go to work tomorrow. |  |
 | `67d6dbbc2e` | tá mé ag guí ar do shon. | taw may egʸ gwee erʸ duh hun. | A message from Grandma: I'm praying for you. |  |
 | `da8aa3f033` | go dtaga biseach ort go luath! go mbeannaí Dia duit! | guh DAH-guh BISH-ukh urt guh LOO-uh! guh MAN-ee JEE-uh dut! | A message from Grandma: Get well soon. God bless you! |  |
-| `824eb51faa` | lá amháin chuaigh Niamh go dtí an margadh. | law uh-WAWN KHOO-ig NEE-uv guh jee un MAR-uh-guh. | The lost wallet: One day Niamh went to the market. |  |
+| `824eb51faa` | lá amháin chuaigh Niamh go dtí an margadh. | law uh-WAWN KHOO-ee NEE-uv guh jee un MAR-uh-guh. | The lost wallet: One day Niamh went to the market. |  |
 | `85fda2c377` | go tobann dúirt sí: "cá bhfuil mo sparán?" | guh TUB-un doorch shee: "kaw will muh SPAR-awn?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
 | `46ae6cc1bc` | bhí imní uirthi. | vee IM-nee ER-hee. | The lost wallet: She was very worried. |  |
 | `fa097655ea` | dúirt fear: "an é seo do sparán?" | doorch far: "un ay shuh duh SPAR-awn?" | The lost wallet: A man said: “Is this your wallet?” |  |

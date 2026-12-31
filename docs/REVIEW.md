@@ -33,6 +33,9 @@ These are the phrases the author is least sure of:
 | Phrase id | Question |
 |---|---|
 | the guide | It leans towards Connacht (*mhaith* wah), with *ao* as ay. Which words would a learner get wrong? |
+| words the guide now writes as the computer voices say them | *féin* fayn, *uaim* OO-im, *chuaigh* KHOO-ee, *inniu* in-YOO, *caint* kighntch, *bain* ban, *tabhairt* tohrtch, *ceann* kyan, *gaoth* gwee, *gabh* gahv, *aghaidh* igh: a good model for a learner? |
+| *beidh*, *raibh* | The guide has bay and rev, the voices are closer to *by* and *rahv*. Which would you teach? |
+| broad *bh* and *mh* | The guide writes w (*mhór* wohr), the voices mostly say v: is w still the one to teach? |
 | `how-are-you`, `how-west` | *Conas atá tú?* as the main one: a fair choice? |
 | `my-name` | *{Seán|Aoife} is ainm dom* |
 | `sorry`, `excuse-me` | *Tá brón orm*, *Gabh mo leithscéal*: used as the notes say? |
