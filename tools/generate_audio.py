@@ -30,8 +30,8 @@ VOICES = {'male': 'ga-IE-ColmNeural', 'female': 'ga-IE-OrlaNeural'}
 RATE = '-10%'  # the app compensates with playbackRate, see THAI_BASE_RATE in app.js
 PROXY = os.environ.get('HTTPS_PROXY') or os.environ.get('https_proxy') or None
 LETTERS = ru.LETTERS  # Irish letters, vowel marks and the hyphen (app/lang.js: notLetters)
-# Words and short phrases that one voice says more clearly at another speed (picked by comparing several takes with two
-# speech recognizers; the voices take no notice of punctuation): {"female": {"ceathrú": "-30%"}}.
+# Words and short phrases that one voice says more clearly another way (picked by comparing several takes with two
+# speech recognizers): other punctuation, or a speed: {"female": {"ceathrú": "-30%", "tae": "tae,"}}.
 TAKES = json.loads((ROOT / 'tools' / 'takes.json').read_text(encoding='utf-8'))
 
 
@@ -160,8 +160,9 @@ async def generate(sem, voice, folder, text, failures, timing):
                 audio, bounds = bytearray(), []
                 # A few single words come back silent from one voice; a full stop after them fixes it.
                 say = text + '.' if attempt >= 2 else text
-                spoken = ru.tts(say)
-                async for chunk in edge_tts.Communicate(spoken, voice, rate=TAKES.get(folder, {}).get(text, RATE), boundary='WordBoundary', proxy=PROXY).stream():
+                take = TAKES.get(folder, {}).get(text, '')
+                spoken = ru.tts(say if take.endswith('%') or not take else take)
+                async for chunk in edge_tts.Communicate(spoken, voice, rate=take if take.endswith('%') else RATE, boundary='WordBoundary', proxy=PROXY).stream():
                     if chunk['type'] == 'audio':
                         audio += chunk['data']
                     elif chunk['type'] == 'WordBoundary':
